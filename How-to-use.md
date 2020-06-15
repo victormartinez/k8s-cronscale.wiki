@@ -1,4 +1,4 @@
-There is a full explanation on [blog post (https://vcrmartinez.com/2020/02/01/Scaling_pods_in_kubernetes_cluster_according_to_daypart) explains the motivation.
+There is a full explanation on [blog post](https://vcrmartinez.com/2020/02/01/Scaling_pods_in_kubernetes_cluster_according_to_daypart) explains the motivation.
 
 Steps to use this project:
 
